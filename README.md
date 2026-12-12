@@ -59,7 +59,7 @@ This project is compliant with version 3.3 of the [_REUSE Specification_]. See
 copyright notices of individual files for more details on copyright and
 licensing information.
 
-[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/abcrypt-zig/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
+[ci-badge]: https://img.shields.io/github/actions/workflow/status/sorairolake/abcrypt-zig/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI
 [ci-url]: https://github.com/sorairolake/abcrypt-zig/actions?query=branch%3Adevelop+workflow%3ACI++
 [abcrypt encrypted data format]: https://sorairolake.github.io/abcrypt/book/format.html
 [docs-url]: https://sorairolake.github.io/abcrypt-zig/
